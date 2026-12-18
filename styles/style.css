@@ -1,0 +1,391 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Cherry+Bomb+One&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Londrina+Shadow&display=swap');
+
+:root {
+  --font-color: #ffffff;
+  --font-family: "Londrina Shadow", "Cherry Bomb One", "Poppins";
+  --bg-theme-gray: #1f1f1f;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+  width: 100%;
+  overflow-x: clip;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+* {
+  color: var(--font-color);
+  font-family: var(--font-family);
+}
+
+a {
+  transition: 1s;
+  text-decoration: none;
+  color: #06b8ff;
+}
+
+/* a:hover {
+  color: #a11e1e;
+  transition: 0.2s;
+} */
+
+p {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+}
+
+.what-is-yorushika {
+  margin-bottom: 1rem;
+}
+
+video {
+  display: block;
+  width: 100%;
+  height: clamp(24rem, 100vh, 59rem);
+  object-fit: cover;
+}
+
+.music-container {
+  flex: 1 1 18rem;
+  width: 100%;
+  max-width: 24rem;
+  min-width: 0;
+  height: auto;
+  position: relative;
+  margin: 0;
+  padding: 0 0 1.25rem;
+  box-sizing: border-box;
+}
+
+.music-title {
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  overflow-wrap: anywhere;
+  margin-top: 0.5rem;
+}
+
+.music-container:hover {
+  background-color: #272727;
+  box-shadow: 1px 0 8px 1px #000000;
+  border-radius: 4px;
+  transition: 0.5s;
+}
+
+.links {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  width: 4rem;
+  height: 4rem;
+  object-fit: contain;
+  transform: translate(-50%, 50%);
+}
+
+.hide {
+  opacity: 0;
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  width: calc(100% - 2rem);
+  aspect-ratio: 7 / 5;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  transition: 0.4s;
+  transform: translateX(-50%);
+}
+
+.hide:hover {
+  opacity: 1;
+  background-color: transparent;
+}
+
+.music-mv {
+  display: block;
+  width: calc(100% - 2rem);
+  height: auto;
+  aspect-ratio: 7 / 5;
+  margin: 1rem auto 0;
+  padding: 0.5rem;
+  border: 5px solid #ffffff;
+  border-radius: 2.5px;
+  box-sizing: border-box;
+}
+
+#musics + .container .music-links {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0.75rem 0 0;
+}
+
+#musics + .container .links {
+  position: static;
+  display: block;
+  width: 3.25rem;
+  height: 3.25rem;
+  object-fit: contain;
+  transform: none;
+}
+
+body {
+  background: linear-gradient(135deg, #5c1b1b 0%, #1f1f1f 48%, #000000 100%);
+  background-attachment: fixed;
+  margin: 0;
+  width: 100%;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+[data-aos] {
+  max-width: 100%;
+}
+
+.anchors {
+  font-size: clamp(2.5rem, 8vw, 8rem);
+  text-align: center;
+  margin-top: 4rem;
+  padding: 0 0.75rem;
+  scroll-margin-top: 5rem;
+}
+
+.title {
+  font-size: clamp(3rem, 11vw, 10rem);
+  animation: pulsing-text 1.5s infinite;
+}
+
+/* .intro-kicker {
+  position: absolute;
+  top: 30%;
+  padding: 0 1rem;
+  font-size: clamp(1.25rem, 4vw, 3rem);
+  text-align: center;
+} */
+
+@keyframes pulsing-text {
+  0% {
+    scale: 0.85;
+  } 50% {
+    scale: 1;
+  } 100% {
+    scale: 0.85;
+  }
+}
+
+.faq {
+  font-size: clamp(1.125rem, 2.3vw, 2rem);
+  line-height: 1.55;
+  text-wrap: wrap;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: clamp(0.75rem, 2.5vw, 1.5rem);
+  margin: 0 auto clamp(2rem, 6vw, 4rem);
+  padding: 0 clamp(0.75rem, 3vw, 2rem);
+  box-sizing: border-box;
+}
+
+.container.what-is-yorushika {
+  margin-bottom: 1rem;
+}
+
+.overview-copy {
+  width: 100%;
+  margin: 0;
+}
+
+.overview-copy .faq {
+  width: 100%;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 4vw, 2rem);
+  box-sizing: border-box;
+}
+
+.nav-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  display: flex;
+  height: 55px;
+  font-size: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-theme-gray);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  column-gap: clamp(1rem, 4vw, 3.5rem);
+  width: 100%;
+  height: 100%;
+}
+
+.nav-links a {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+audio {
+  position: absolute;
+  bottom: 0.75rem;
+  left: 50%;
+  width: calc(100% - 1rem);
+  max-width: 18rem;
+  transform: translateX(-50%);
+}
+
+.nav-container {
+  box-shadow: 0px 0px 10px 3px rgb(0,0, 0);
+}
+
+.nav-container p:hover {
+  color: black;
+  transition: 0.2s;
+}
+.img-container {
+  width: 100%;
+  position: relative;
+  /* top: 2.5rem; */
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.intro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.intro .title {
+  position: absolute;
+  /* top: 50%; */
+  /* left: 50%; */
+  /* transform: translate(-50%, -50%); */
+}
+
+@media (max-width: 990px) {
+  .nav-container {
+    font-size: 1rem;
+    transition: 0.2s;
+  }
+}
+
+@media (max-width: 765px) {
+  .nav-container {
+    display: block;
+    height: 55px;
+    padding: 0 12px;
+    box-sizing: border-box;
+  }
+
+  .nav-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 55px;
+    padding: 0 8px;
+    border: 0;
+    background: transparent;
+    color: var(--font-color);
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  .nav-toggle-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .nav-toggle-icon span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: var(--font-color);
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 55px;
+    left: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    height: auto;
+    padding: 8px 12px 12px;
+    box-sizing: border-box;
+    background-color: var(--bg-theme-gray);
+    box-shadow: 0 8px 10px rgb(0 0 0 / 35%);
+  }
+
+  .nav-container.is-open .nav-links {
+    display: flex;
+  }
+
+  .nav-links a {
+    height: auto;
+    padding: 10px 8px;
+  }
+
+  .nav-links p {
+    font-size: 1rem;
+  }
+
+}
+
+@media (hover: none) {
+  .hide {
+    opacity: 1;
+    background-color: transparent;
+  }
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #292929;
+  min-height: 12rem;
+  height: auto;
+  gap: 0.75rem;
+  padding: 2rem;
+  box-sizing: border-box;
+  text-align: center;
+}
